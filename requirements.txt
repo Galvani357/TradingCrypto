@@ -1,0 +1,57 @@
+# Core dependencies
+ccxt>=4.4.96                        # Multi-exchange unified API
+pandas>=2.3.1                       # Data manipulation
+numpy>=2.2.6                        # Numerical computations
+scipy>=1.16.0                       # Scientific computing
+
+# Technical analysis
+ta-lib>=                            # Technical indicators (requires C library)
+
+# Machine learning / AI
+torch>=2.7.1                        # PyTorch for LSTM models
+scikit-learn>=1.7.1                 # ML utilities
+lightgbm>=4.6.0                     # Gradient boosting
+xgboost>=3.0.2                      # Alternative gradient boosting
+
+# Real-time data
+websocket-client>=1.8.0             # WebSocket connections
+aiohttp>=3.12.14                    # Async HTTP client
+aiokafka>=0.12.0                    # Kafka for event streaming (optional)
+
+# Dashboard & visualization
+PyQt6>=6-6.9.1                      # Dashboard
+plotly>=5.24.1                      # Interactive plots
+matplotlib>=3.10.3                  # Static plots
+
+
+# Logging & monitoring
+loguru>=0.7.3                       # Advanced logging
+tqdm>=4.67.1                        # Progress bars
+watchdog>=6.0.0
+
+# Performance & optimization
+orjson>=3.11.1                      # Fast JSON parsing
+numba>=0.61.2                       # JIT compilation
+bottleneck>=1.5.0                   # Fast array operations
+vectorbt>=0.28.0                    # Backtesting framework
+empyrical>=0.5.5                    # Performance metrics
+psutil>=7.0.0
+
+# Utilities
+python-dotenv>=1.1.1                # Environment variables
+pydantic>=2.11.7                    # Data validation
+pyee>=13.0.0                        # Event emitter
+tenacity>=9.1.2                     # Retry logic
+optuna>=4.4.0                       # Hyperparameter optimization
+
+# Testing
+pytest>=8.4.1                       # Unit testing
+pytest-asyncio>=1.1.0               # Async test support
+pytest-cov>=6.2.1                   # Coverage reports
+
+# Development (optional)
+black>=                             # Code formatting
+flake8>=                            # Linting
+mypy>=                              # Type checking
+ipython>=9.4.0                      # Interactive shell
+ipython>=8.18.0                     # Interactive shell
